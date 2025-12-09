@@ -1,0 +1,6 @@
+@MOM.WebAPI_HostAddress = http://localhost:5193
+
+GET {{MOM.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

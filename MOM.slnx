@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MOM/MOM.Application/MOM.Application.csproj" />
+  <Project Path="MOM/MOM.Domain/MOM.Domain.csproj" />
+  <Project Path="MOM/MOM.Infrastructure/MOM.Infrastructure.csproj" />
+  <Project Path="MOM/MOM.WebAPI/MOM.WebAPI.csproj" />
+</Solution>
